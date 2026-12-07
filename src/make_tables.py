@@ -1,6 +1,6 @@
 """Build results tables from the results file.
 
-Owner: Valery. Starter file, fill in the TODOs.
+Owner: Valary. Starter file, fill in the TODOs.
 """
 
 def main():

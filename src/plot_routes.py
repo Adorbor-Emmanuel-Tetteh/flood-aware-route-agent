@@ -1,6 +1,6 @@
 """Draw a map and a route.
 
-Owner: Valery. Starter file, fill in the TODOs.
+Owner: Valary. Starter file, fill in the TODOs.
 """
 
 def draw_route(network, route, closed_roads, out_path):
