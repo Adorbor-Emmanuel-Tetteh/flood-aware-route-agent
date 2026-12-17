@@ -13,4 +13,5 @@
 | 2026-12-14 | Claude | Wrote `src/agent.py` (plan-once baseline and oracle) and its tests | Ran `pytest`; checked the oracle is never costlier than plan-once |
 | 2026-12-15 | Claude | Wrote working versions of `generate_map`, `closures`, `scenarios`, `logger`, `run_experiment` and `make_tables` so the baseline could run before the deadline | Ran `pytest` (32 passed); ran the pipeline twice and got identical files; reproduced the table on a second computer |
 | 2026-12-16 | Claude | Drafted the M3 report and data sheet from the real run output | Compared every number with `results/baseline_table.csv` and `failures.csv` |
-
+| 2026-12-17 | Claude | Mimi: helped understand the code, explain difficult parts and review the data implementation (`generate_map`, `closures`, `scenarios`) | Mimi reviewed the files with Claude, ran `python -m pytest` (41 passed) and `python -m src.scenarios --check` (frozen file unchanged, no leak) |
+| 2026-12-17 | Claude | Gabriel: adapted `logger`, `run_experiment`, `make_tables` and `test_pipeline` to Mimi's scenario format, re-ran the baseline on the frozen test set and rebuilt the M3 report from the new output | Ran `python -m pytest` (45 passed); ran the experiment twice and got identical files; compared every number in the report with `results/baseline_table.csv` and `failures.csv` |

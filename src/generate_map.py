@@ -1,52 +1,81 @@
-"""Seeded random road map (a random geometric graph).
+"""Seeded random road map generator (random geometric graph).
 
-Owner: Mimi. Written as a working version so the baseline can run. Read it, change it, own it.
+Owner: Mimi.
 
-The map is a plain dict:
-    {"nodes": [{"id": "N0", "x": 0.12, "y": 0.80}, ...],
-     "edges": [{"id": "E0", "source": "N0", "target": "N5", "cost": 0.31}, ...]}
-A road costs its straight-line length, so the A* straight-line guess never overestimates.
+The map is a plain dict (no extra libraries needed):
+{
+  "nodes": [{"id": "N0", "x": 0.12, "y": 0.80}, ...],
+  "edges": [{"id": "E0", "source": "N0", "target": "N5", "cost": 0.31}, ...],
+}
+A road costs its straight-line length, so A* never overestimates with straight-line distance.
 """
 import math
 import random
 
 
 def generate_map(seed, n_nodes=25, k=3):
-    """Return a connected road map. The same seed always gives exactly the same map."""
+    """Return a connected road map for the given seed.
+
+    Same seed must always give exactly the same map.
+    """
+    # 1. A private random generator: the same seed gives the same numbers every time.
     rng = random.Random(seed)
-    points = [(rng.random(), rng.random()) for _ in range(n_nodes)]
-    ids = [f"N{i}" for i in range(n_nodes)]
 
-    roads = {}   # (smaller index, bigger index) -> straight-line length
-
-    def add_road(i, j):
-        if i != j:
-            roads[(min(i, j), max(i, j))] = math.dist(points[i], points[j])
-
-    # join every junction to its k nearest neighbours
+    # 2. Place each junction at a random spot in a 1 x 1 square.
+    nodes = []
     for i in range(n_nodes):
-        nearest = sorted((j for j in range(n_nodes) if j != i), key=lambda j: math.dist(points[i], points[j]))
-        for j in nearest[:k]:
-            add_road(i, j)
+        nodes.append({"id": f"N{i}", "x": rng.random(), "y": rng.random()})
+    pos = {n["id"]: (n["x"], n["y"]) for n in nodes}
 
-    # if the map fell into separate groups, join the closest pair of groups until it is one piece
-    group = list(range(n_nodes))
+    # 3. Join each junction to its k nearest neighbours.
+    #    A road is stored as a pair (smaller id first) in a set, so A-B and B-A count once.
+    roads = set()
+    for a in nodes:
+        others = [b for b in nodes if b["id"] != a["id"]]
+        others.sort(key=lambda b: math.dist(pos[a["id"]], pos[b["id"]]))
+        for b in others[:k]:
+            roads.add(tuple(sorted((a["id"], b["id"]))))
 
-    def find(a):
-        while group[a] != a:
-            group[a] = group[group[a]]
-            a = group[a]
-        return a
+    # 5. If the map is in separate pieces, join the closest pair of junctions
+    #    between the first piece and the rest, until there is only one piece.
+    groups = _find_groups(nodes, roads)
+    while len(groups) > 1:
+        first = groups[0]
+        best = None
+        for a in first:
+            for b in pos:
+                if b not in first:
+                    d = math.dist(pos[a], pos[b])
+                    if best is None or d < best[0]:
+                        best = (d, a, b)
+        roads.add(tuple(sorted((best[1], best[2]))))
+        groups = _find_groups(nodes, roads)
 
-    for (i, j) in roads:
-        group[find(i)] = find(j)
-    while len({find(i) for i in range(n_nodes)}) > 1:
-        _, i, j = min((math.dist(points[i], points[j]), i, j)
-                      for i in range(n_nodes) for j in range(i + 1, n_nodes) if find(i) != find(j))
-        add_road(i, j)
-        group[find(i)] = find(j)
+    # 4. Each road costs its straight-line length. Sorting the roads keeps the order fixed.
+    edges = []
+    for i, (a, b) in enumerate(sorted(roads)):
+        edges.append({"id": f"E{i}", "source": a, "target": b, "cost": math.dist(pos[a], pos[b])})
 
-    nodes = [{"id": ids[i], "x": points[i][0], "y": points[i][1]} for i in range(n_nodes)]
-    edges = [{"id": f"E{n}", "source": ids[i], "target": ids[j], "cost": cost}
-             for n, ((i, j), cost) in enumerate(sorted(roads.items()))]
     return {"nodes": nodes, "edges": edges}
+
+
+def _find_groups(nodes, roads):
+    """Split the junctions into connected groups (pieces of the map)."""
+    neighbours = {n["id"]: [] for n in nodes}
+    for a, b in roads:
+        neighbours[a].append(b)
+        neighbours[b].append(a)
+    groups, seen = [], set()
+    for n in nodes:
+        if n["id"] in seen:
+            continue
+        group, stack = set(), [n["id"]]
+        while stack:
+            cur = stack.pop()
+            if cur in group:
+                continue
+            group.add(cur)
+            stack.extend(neighbours[cur])
+        seen |= group
+        groups.append(group)
+    return groups
