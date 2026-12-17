@@ -15,7 +15,7 @@ All maps, flood/road closures, scenarios, and evaluation results in this reposit
 | Mimi | `src/generate_map.py`, `src/closures.py`, `src/scenarios.py`, and evaluation protocol |
 | Gabriel | `src/planner.py`, `src/agent.py`, and co-owner of `src/run_experiment.py` (with Emmanuel) |
 | Cindy | `src/validators.py`, `src/demo.py`, and risk/ethics/problem sections |
-| Valery | `src/make_tables.py`, `src/plot_routes.py`, and literature/sources |
+| Valary | `src/make_tables.py`, `src/plot_routes.py`, and literature/sources |
 
 ## Folder Structure
 - `src/` — Simulation modules (`generate_map.py`, `closures.py`, `scenarios.py`, `planner.py`, `agent.py`, `validators.py`, `logger.py`, `run_experiment.py`, `demo.py`, `make_tables.py`, `plot_routes.py`)
