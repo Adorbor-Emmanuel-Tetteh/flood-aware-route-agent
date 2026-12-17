@@ -7,7 +7,6 @@ import math
 import pytest
 from src.generate_map import generate_map
 
-pytestmark = pytest.mark.xfail(raises=NotImplementedError, reason="generate_map is not written yet")
 
 
 def positions(m):

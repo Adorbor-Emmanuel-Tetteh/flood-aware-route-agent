@@ -1,0 +1,1282 @@
+[
+ {
+  "map_seed": 100,
+  "closure_rate": 0.1,
+  "start": "N17",
+  "goal": "N3",
+  "closure_seed": 10001000,
+  "scenario_id": "S001"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.1,
+  "start": "N17",
+  "goal": "N18",
+  "closure_seed": 10001001,
+  "scenario_id": "S002"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.1,
+  "start": "N14",
+  "goal": "N5",
+  "closure_seed": 10001002,
+  "scenario_id": "S003"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.1,
+  "start": "N20",
+  "goal": "N22",
+  "closure_seed": 10001003,
+  "scenario_id": "S004"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.1,
+  "start": "N8",
+  "goal": "N17",
+  "closure_seed": 10001004,
+  "scenario_id": "S005"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.2,
+  "start": "N8",
+  "goal": "N12",
+  "closure_seed": 10002000,
+  "scenario_id": "S006"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.2,
+  "start": "N15",
+  "goal": "N6",
+  "closure_seed": 10002001,
+  "scenario_id": "S007"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.2,
+  "start": "N10",
+  "goal": "N2",
+  "closure_seed": 10002002,
+  "scenario_id": "S008"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.2,
+  "start": "N11",
+  "goal": "N13",
+  "closure_seed": 10002003,
+  "scenario_id": "S009"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N8",
+  "closure_seed": 10002004,
+  "scenario_id": "S010"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.3,
+  "start": "N8",
+  "goal": "N19",
+  "closure_seed": 10003000,
+  "scenario_id": "S011"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.3,
+  "start": "N16",
+  "goal": "N8",
+  "closure_seed": 10003001,
+  "scenario_id": "S012"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.3,
+  "start": "N20",
+  "goal": "N4",
+  "closure_seed": 10003002,
+  "scenario_id": "S013"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.3,
+  "start": "N3",
+  "goal": "N24",
+  "closure_seed": 10003003,
+  "scenario_id": "S014"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": 0.3,
+  "start": "N6",
+  "goal": "N7",
+  "closure_seed": 10003004,
+  "scenario_id": "S015"
+ },
+ {
+  "map_seed": 100,
+  "closure_rate": "cut",
+  "start": "N12",
+  "goal": "N6",
+  "closure_seed": 10099000,
+  "scenario_id": "S016"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.1,
+  "start": "N20",
+  "goal": "N22",
+  "closure_seed": 10101000,
+  "scenario_id": "S017"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.1,
+  "start": "N15",
+  "goal": "N1",
+  "closure_seed": 10101001,
+  "scenario_id": "S018"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.1,
+  "start": "N13",
+  "goal": "N17",
+  "closure_seed": 10101002,
+  "scenario_id": "S019"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.1,
+  "start": "N19",
+  "goal": "N11",
+  "closure_seed": 10101003,
+  "scenario_id": "S020"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.1,
+  "start": "N21",
+  "goal": "N5",
+  "closure_seed": 10101004,
+  "scenario_id": "S021"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N1",
+  "closure_seed": 10102000,
+  "scenario_id": "S022"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.2,
+  "start": "N17",
+  "goal": "N13",
+  "closure_seed": 10102001,
+  "scenario_id": "S023"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.2,
+  "start": "N21",
+  "goal": "N19",
+  "closure_seed": 10102002,
+  "scenario_id": "S024"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N22",
+  "closure_seed": 10102003,
+  "scenario_id": "S025"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.2,
+  "start": "N14",
+  "goal": "N16",
+  "closure_seed": 10102004,
+  "scenario_id": "S026"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.3,
+  "start": "N15",
+  "goal": "N14",
+  "closure_seed": 10103000,
+  "scenario_id": "S027"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.3,
+  "start": "N7",
+  "goal": "N18",
+  "closure_seed": 10103001,
+  "scenario_id": "S028"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.3,
+  "start": "N17",
+  "goal": "N13",
+  "closure_seed": 10103002,
+  "scenario_id": "S029"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.3,
+  "start": "N1",
+  "goal": "N11",
+  "closure_seed": 10103003,
+  "scenario_id": "S030"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": 0.3,
+  "start": "N10",
+  "goal": "N13",
+  "closure_seed": 10103004,
+  "scenario_id": "S031"
+ },
+ {
+  "map_seed": 101,
+  "closure_rate": "cut",
+  "start": "N14",
+  "goal": "N8",
+  "closure_seed": 10199000,
+  "scenario_id": "S032"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.1,
+  "start": "N3",
+  "goal": "N8",
+  "closure_seed": 10201000,
+  "scenario_id": "S033"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.1,
+  "start": "N12",
+  "goal": "N18",
+  "closure_seed": 10201001,
+  "scenario_id": "S034"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.1,
+  "start": "N2",
+  "goal": "N8",
+  "closure_seed": 10201002,
+  "scenario_id": "S035"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.1,
+  "start": "N17",
+  "goal": "N6",
+  "closure_seed": 10201003,
+  "scenario_id": "S036"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.1,
+  "start": "N23",
+  "goal": "N1",
+  "closure_seed": 10201004,
+  "scenario_id": "S037"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.2,
+  "start": "N6",
+  "goal": "N4",
+  "closure_seed": 10202000,
+  "scenario_id": "S038"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.2,
+  "start": "N19",
+  "goal": "N23",
+  "closure_seed": 10202001,
+  "scenario_id": "S039"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.2,
+  "start": "N12",
+  "goal": "N6",
+  "closure_seed": 10202002,
+  "scenario_id": "S040"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.2,
+  "start": "N0",
+  "goal": "N22",
+  "closure_seed": 10202003,
+  "scenario_id": "S041"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.2,
+  "start": "N14",
+  "goal": "N6",
+  "closure_seed": 10202004,
+  "scenario_id": "S042"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.3,
+  "start": "N14",
+  "goal": "N16",
+  "closure_seed": 10203000,
+  "scenario_id": "S043"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.3,
+  "start": "N8",
+  "goal": "N9",
+  "closure_seed": 10203001,
+  "scenario_id": "S044"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.3,
+  "start": "N0",
+  "goal": "N18",
+  "closure_seed": 10203002,
+  "scenario_id": "S045"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.3,
+  "start": "N21",
+  "goal": "N4",
+  "closure_seed": 10203003,
+  "scenario_id": "S046"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": 0.3,
+  "start": "N18",
+  "goal": "N14",
+  "closure_seed": 10203004,
+  "scenario_id": "S047"
+ },
+ {
+  "map_seed": 102,
+  "closure_rate": "cut",
+  "start": "N14",
+  "goal": "N16",
+  "closure_seed": 10299000,
+  "scenario_id": "S048"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.1,
+  "start": "N17",
+  "goal": "N11",
+  "closure_seed": 10301000,
+  "scenario_id": "S049"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.1,
+  "start": "N23",
+  "goal": "N12",
+  "closure_seed": 10301001,
+  "scenario_id": "S050"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.1,
+  "start": "N8",
+  "goal": "N12",
+  "closure_seed": 10301002,
+  "scenario_id": "S051"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.1,
+  "start": "N2",
+  "goal": "N5",
+  "closure_seed": 10301003,
+  "scenario_id": "S052"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.1,
+  "start": "N1",
+  "goal": "N18",
+  "closure_seed": 10301004,
+  "scenario_id": "S053"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.2,
+  "start": "N22",
+  "goal": "N24",
+  "closure_seed": 10302000,
+  "scenario_id": "S054"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.2,
+  "start": "N9",
+  "goal": "N7",
+  "closure_seed": 10302001,
+  "scenario_id": "S055"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.2,
+  "start": "N22",
+  "goal": "N15",
+  "closure_seed": 10302002,
+  "scenario_id": "S056"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.2,
+  "start": "N3",
+  "goal": "N18",
+  "closure_seed": 10302003,
+  "scenario_id": "S057"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.2,
+  "start": "N9",
+  "goal": "N13",
+  "closure_seed": 10302004,
+  "scenario_id": "S058"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.3,
+  "start": "N15",
+  "goal": "N23",
+  "closure_seed": 10303000,
+  "scenario_id": "S059"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.3,
+  "start": "N10",
+  "goal": "N11",
+  "closure_seed": 10303001,
+  "scenario_id": "S060"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.3,
+  "start": "N10",
+  "goal": "N15",
+  "closure_seed": 10303002,
+  "scenario_id": "S061"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.3,
+  "start": "N12",
+  "goal": "N7",
+  "closure_seed": 10303003,
+  "scenario_id": "S062"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": 0.3,
+  "start": "N7",
+  "goal": "N17",
+  "closure_seed": 10303004,
+  "scenario_id": "S063"
+ },
+ {
+  "map_seed": 103,
+  "closure_rate": "cut",
+  "start": "N8",
+  "goal": "N24",
+  "closure_seed": 10399000,
+  "scenario_id": "S064"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.1,
+  "start": "N6",
+  "goal": "N1",
+  "closure_seed": 10401000,
+  "scenario_id": "S065"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.1,
+  "start": "N19",
+  "goal": "N4",
+  "closure_seed": 10401001,
+  "scenario_id": "S066"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.1,
+  "start": "N8",
+  "goal": "N18",
+  "closure_seed": 10401002,
+  "scenario_id": "S067"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.1,
+  "start": "N19",
+  "goal": "N18",
+  "closure_seed": 10401003,
+  "scenario_id": "S068"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.1,
+  "start": "N21",
+  "goal": "N12",
+  "closure_seed": 10401004,
+  "scenario_id": "S069"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.2,
+  "start": "N5",
+  "goal": "N16",
+  "closure_seed": 10402000,
+  "scenario_id": "S070"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.2,
+  "start": "N16",
+  "goal": "N4",
+  "closure_seed": 10402001,
+  "scenario_id": "S071"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.2,
+  "start": "N15",
+  "goal": "N16",
+  "closure_seed": 10402002,
+  "scenario_id": "S072"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.2,
+  "start": "N18",
+  "goal": "N24",
+  "closure_seed": 10402003,
+  "scenario_id": "S073"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.2,
+  "start": "N21",
+  "goal": "N23",
+  "closure_seed": 10402004,
+  "scenario_id": "S074"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.3,
+  "start": "N1",
+  "goal": "N22",
+  "closure_seed": 10403000,
+  "scenario_id": "S075"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.3,
+  "start": "N23",
+  "goal": "N7",
+  "closure_seed": 10403001,
+  "scenario_id": "S076"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.3,
+  "start": "N16",
+  "goal": "N19",
+  "closure_seed": 10403002,
+  "scenario_id": "S077"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.3,
+  "start": "N12",
+  "goal": "N0",
+  "closure_seed": 10403003,
+  "scenario_id": "S078"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": 0.3,
+  "start": "N18",
+  "goal": "N22",
+  "closure_seed": 10403004,
+  "scenario_id": "S079"
+ },
+ {
+  "map_seed": 104,
+  "closure_rate": "cut",
+  "start": "N16",
+  "goal": "N5",
+  "closure_seed": 10499000,
+  "scenario_id": "S080"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.1,
+  "start": "N6",
+  "goal": "N23",
+  "closure_seed": 10501000,
+  "scenario_id": "S081"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.1,
+  "start": "N22",
+  "goal": "N7",
+  "closure_seed": 10501001,
+  "scenario_id": "S082"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.1,
+  "start": "N23",
+  "goal": "N14",
+  "closure_seed": 10501002,
+  "scenario_id": "S083"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.1,
+  "start": "N0",
+  "goal": "N20",
+  "closure_seed": 10501003,
+  "scenario_id": "S084"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.1,
+  "start": "N7",
+  "goal": "N13",
+  "closure_seed": 10501004,
+  "scenario_id": "S085"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N4",
+  "closure_seed": 10502000,
+  "scenario_id": "S086"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.2,
+  "start": "N18",
+  "goal": "N0",
+  "closure_seed": 10502001,
+  "scenario_id": "S087"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.2,
+  "start": "N22",
+  "goal": "N8",
+  "closure_seed": 10502002,
+  "scenario_id": "S088"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N4",
+  "closure_seed": 10502003,
+  "scenario_id": "S089"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.2,
+  "start": "N13",
+  "goal": "N6",
+  "closure_seed": 10502004,
+  "scenario_id": "S090"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.3,
+  "start": "N8",
+  "goal": "N14",
+  "closure_seed": 10503000,
+  "scenario_id": "S091"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.3,
+  "start": "N23",
+  "goal": "N6",
+  "closure_seed": 10503001,
+  "scenario_id": "S092"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.3,
+  "start": "N9",
+  "goal": "N8",
+  "closure_seed": 10503002,
+  "scenario_id": "S093"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.3,
+  "start": "N2",
+  "goal": "N15",
+  "closure_seed": 10503003,
+  "scenario_id": "S094"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": 0.3,
+  "start": "N14",
+  "goal": "N2",
+  "closure_seed": 10503004,
+  "scenario_id": "S095"
+ },
+ {
+  "map_seed": 105,
+  "closure_rate": "cut",
+  "start": "N13",
+  "goal": "N21",
+  "closure_seed": 10599000,
+  "scenario_id": "S096"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.1,
+  "start": "N21",
+  "goal": "N23",
+  "closure_seed": 10601000,
+  "scenario_id": "S097"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.1,
+  "start": "N6",
+  "goal": "N2",
+  "closure_seed": 10601001,
+  "scenario_id": "S098"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.1,
+  "start": "N9",
+  "goal": "N0",
+  "closure_seed": 10601002,
+  "scenario_id": "S099"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.1,
+  "start": "N1",
+  "goal": "N23",
+  "closure_seed": 10601003,
+  "scenario_id": "S100"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.1,
+  "start": "N16",
+  "goal": "N4",
+  "closure_seed": 10601004,
+  "scenario_id": "S101"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.2,
+  "start": "N24",
+  "goal": "N21",
+  "closure_seed": 10602000,
+  "scenario_id": "S102"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.2,
+  "start": "N22",
+  "goal": "N16",
+  "closure_seed": 10602001,
+  "scenario_id": "S103"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.2,
+  "start": "N2",
+  "goal": "N0",
+  "closure_seed": 10602002,
+  "scenario_id": "S104"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.2,
+  "start": "N7",
+  "goal": "N21",
+  "closure_seed": 10602003,
+  "scenario_id": "S105"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.2,
+  "start": "N21",
+  "goal": "N13",
+  "closure_seed": 10602004,
+  "scenario_id": "S106"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.3,
+  "start": "N19",
+  "goal": "N13",
+  "closure_seed": 10603000,
+  "scenario_id": "S107"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.3,
+  "start": "N2",
+  "goal": "N18",
+  "closure_seed": 10603001,
+  "scenario_id": "S108"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.3,
+  "start": "N20",
+  "goal": "N6",
+  "closure_seed": 10603002,
+  "scenario_id": "S109"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.3,
+  "start": "N4",
+  "goal": "N12",
+  "closure_seed": 10603003,
+  "scenario_id": "S110"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": 0.3,
+  "start": "N1",
+  "goal": "N17",
+  "closure_seed": 10603004,
+  "scenario_id": "S111"
+ },
+ {
+  "map_seed": 106,
+  "closure_rate": "cut",
+  "start": "N19",
+  "goal": "N1",
+  "closure_seed": 10699000,
+  "scenario_id": "S112"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.1,
+  "start": "N3",
+  "goal": "N12",
+  "closure_seed": 10701000,
+  "scenario_id": "S113"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.1,
+  "start": "N4",
+  "goal": "N12",
+  "closure_seed": 10701001,
+  "scenario_id": "S114"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.1,
+  "start": "N14",
+  "goal": "N5",
+  "closure_seed": 10701002,
+  "scenario_id": "S115"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.1,
+  "start": "N1",
+  "goal": "N11",
+  "closure_seed": 10701003,
+  "scenario_id": "S116"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.1,
+  "start": "N12",
+  "goal": "N1",
+  "closure_seed": 10701004,
+  "scenario_id": "S117"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.2,
+  "start": "N24",
+  "goal": "N19",
+  "closure_seed": 10702000,
+  "scenario_id": "S118"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.2,
+  "start": "N16",
+  "goal": "N17",
+  "closure_seed": 10702001,
+  "scenario_id": "S119"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.2,
+  "start": "N23",
+  "goal": "N9",
+  "closure_seed": 10702002,
+  "scenario_id": "S120"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.2,
+  "start": "N12",
+  "goal": "N3",
+  "closure_seed": 10702003,
+  "scenario_id": "S121"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.2,
+  "start": "N5",
+  "goal": "N12",
+  "closure_seed": 10702004,
+  "scenario_id": "S122"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.3,
+  "start": "N20",
+  "goal": "N17",
+  "closure_seed": 10703000,
+  "scenario_id": "S123"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.3,
+  "start": "N9",
+  "goal": "N18",
+  "closure_seed": 10703001,
+  "scenario_id": "S124"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.3,
+  "start": "N17",
+  "goal": "N16",
+  "closure_seed": 10703002,
+  "scenario_id": "S125"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.3,
+  "start": "N0",
+  "goal": "N6",
+  "closure_seed": 10703003,
+  "scenario_id": "S126"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": 0.3,
+  "start": "N23",
+  "goal": "N20",
+  "closure_seed": 10703004,
+  "scenario_id": "S127"
+ },
+ {
+  "map_seed": 107,
+  "closure_rate": "cut",
+  "start": "N24",
+  "goal": "N10",
+  "closure_seed": 10799000,
+  "scenario_id": "S128"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.1,
+  "start": "N0",
+  "goal": "N6",
+  "closure_seed": 10801000,
+  "scenario_id": "S129"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.1,
+  "start": "N16",
+  "goal": "N20",
+  "closure_seed": 10801001,
+  "scenario_id": "S130"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.1,
+  "start": "N5",
+  "goal": "N17",
+  "closure_seed": 10801002,
+  "scenario_id": "S131"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.1,
+  "start": "N3",
+  "goal": "N16",
+  "closure_seed": 10801003,
+  "scenario_id": "S132"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.1,
+  "start": "N22",
+  "goal": "N20",
+  "closure_seed": 10801004,
+  "scenario_id": "S133"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.2,
+  "start": "N16",
+  "goal": "N22",
+  "closure_seed": 10802000,
+  "scenario_id": "S134"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.2,
+  "start": "N6",
+  "goal": "N5",
+  "closure_seed": 10802001,
+  "scenario_id": "S135"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.2,
+  "start": "N16",
+  "goal": "N0",
+  "closure_seed": 10802002,
+  "scenario_id": "S136"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.2,
+  "start": "N11",
+  "goal": "N3",
+  "closure_seed": 10802003,
+  "scenario_id": "S137"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.2,
+  "start": "N5",
+  "goal": "N23",
+  "closure_seed": 10802004,
+  "scenario_id": "S138"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.3,
+  "start": "N6",
+  "goal": "N2",
+  "closure_seed": 10803000,
+  "scenario_id": "S139"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.3,
+  "start": "N17",
+  "goal": "N10",
+  "closure_seed": 10803001,
+  "scenario_id": "S140"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.3,
+  "start": "N6",
+  "goal": "N1",
+  "closure_seed": 10803002,
+  "scenario_id": "S141"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.3,
+  "start": "N5",
+  "goal": "N11",
+  "closure_seed": 10803003,
+  "scenario_id": "S142"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": 0.3,
+  "start": "N13",
+  "goal": "N10",
+  "closure_seed": 10803004,
+  "scenario_id": "S143"
+ },
+ {
+  "map_seed": 108,
+  "closure_rate": "cut",
+  "start": "N4",
+  "goal": "N13",
+  "closure_seed": 10899000,
+  "scenario_id": "S144"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.1,
+  "start": "N1",
+  "goal": "N11",
+  "closure_seed": 10901000,
+  "scenario_id": "S145"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.1,
+  "start": "N5",
+  "goal": "N4",
+  "closure_seed": 10901001,
+  "scenario_id": "S146"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.1,
+  "start": "N24",
+  "goal": "N11",
+  "closure_seed": 10901002,
+  "scenario_id": "S147"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.1,
+  "start": "N0",
+  "goal": "N7",
+  "closure_seed": 10901003,
+  "scenario_id": "S148"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.1,
+  "start": "N18",
+  "goal": "N17",
+  "closure_seed": 10901004,
+  "scenario_id": "S149"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.2,
+  "start": "N10",
+  "goal": "N9",
+  "closure_seed": 10902000,
+  "scenario_id": "S150"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.2,
+  "start": "N21",
+  "goal": "N18",
+  "closure_seed": 10902001,
+  "scenario_id": "S151"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.2,
+  "start": "N6",
+  "goal": "N3",
+  "closure_seed": 10902002,
+  "scenario_id": "S152"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.2,
+  "start": "N6",
+  "goal": "N16",
+  "closure_seed": 10902003,
+  "scenario_id": "S153"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.2,
+  "start": "N1",
+  "goal": "N10",
+  "closure_seed": 10902004,
+  "scenario_id": "S154"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.3,
+  "start": "N5",
+  "goal": "N10",
+  "closure_seed": 10903000,
+  "scenario_id": "S155"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.3,
+  "start": "N14",
+  "goal": "N2",
+  "closure_seed": 10903001,
+  "scenario_id": "S156"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.3,
+  "start": "N17",
+  "goal": "N24",
+  "closure_seed": 10903002,
+  "scenario_id": "S157"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.3,
+  "start": "N14",
+  "goal": "N17",
+  "closure_seed": 10903003,
+  "scenario_id": "S158"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": 0.3,
+  "start": "N9",
+  "goal": "N4",
+  "closure_seed": 10903004,
+  "scenario_id": "S159"
+ },
+ {
+  "map_seed": 109,
+  "closure_rate": "cut",
+  "start": "N15",
+  "goal": "N22",
+  "closure_seed": 10999000,
+  "scenario_id": "S160"
+ }
+]
