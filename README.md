@@ -26,15 +26,8 @@ All maps, flood/road closures, scenarios, and evaluation results in this reposit
 - `docs/` — M2 proposal, architecture figure, system card, and report datasheet
 
 ## Quick Start
-1. **Install dependencies:**
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
-2. **Generate synthetic map/data:**
-   ```powershell
-   python -m src.generate_data --seed 42 --output data/sample_network_seed42.json
-   ```
-3. **Run tests:**
-   ```powershell
-   python -m pytest
-   ```
+1. Install dependencies: `pip install -r requirements.txt`
+2. Run the tests: `python -m pytest`
+3. Freeze the test list: `python -m src.scenarios`
+4. Run the baseline and oracle: `python -m src.run_experiment`
+5. Build the results table: `python -m src.make_tables`

@@ -1,14 +1,28 @@
-"""One log line per trip.
+"""One log line per trip, written to a CSV file.
 
-Owner: Emmanuel. Starter file, fill in the TODOs.
+Owner: Emmanuel. Working version so the baseline can run. Read it, change it, own it.
+Nothing personal is ever logged (there is none in this project).
 """
+import csv
+import os
 
-def log_trip(path, scenario_id, agent_name, result):
-    """Append one line to the log file at path.
+FIELDS = ["scenario_id", "agent", "closure_rate", "start", "goal", "outcome",
+          "cost", "steps", "nodes_expanded", "replans", "route"]
 
-    Record: scenario id, agent name, route, cost, outcome, re-plans, nodes expanded.
-    Never log anything personal (there is none in this project).
-    """
-    # TODO: create the file with a header if it does not exist yet
-    # TODO: append one row per call
-    raise NotImplementedError("log_trip is not written yet")
+
+def start_log(path):
+    """Create the log file with a header row (replaces an old file)."""
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        csv.writer(f).writerow(FIELDS)
+
+
+def log_trip(path, scenario_id, agent_name, result, extra=None):
+    """Append one row. extra can hold closure_rate, start and goal."""
+    extra = extra or {}
+    row = [scenario_id, agent_name, extra.get("closure_rate", ""), extra.get("start", ""), extra.get("goal", ""),
+           result["outcome"], "" if result["cost"] is None else round(result["cost"], 6),
+           max(len(result["route"]) - 1, 0), result["nodes_expanded"], result["replans"],
+           ">".join(result["route"])]
+    with open(path, "a", newline="", encoding="utf-8") as f:
+        csv.writer(f).writerow(row)
