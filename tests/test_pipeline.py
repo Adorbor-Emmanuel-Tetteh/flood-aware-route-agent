@@ -1,38 +1,39 @@
-"""Tests for closures, scenarios (frozen list, no leakage) and the experiment runner."""
-import pytest
-from src.closures import pick_closed_roads
-from src.generate_map import generate_map
-from src.run_experiment import closed_roads_for, run_scenario
-from src.scenarios import DEV_MAP_SEEDS, build_scenarios, check_no_leakage
+"""Tests for the experiment runner on the frozen test set."""
+import csv
+from src.make_tables import build_table, failure_rows
+from src.run_experiment import main, run_scenario
+from src.scenarios import TEST_FILE, load_scenarios
 
-
-def test_same_closure_seed_gives_same_closed_roads():
-    ids = [f"E{i}" for i in range(40)]
-    assert pick_closed_roads(ids, 0.2, seed=5) == pick_closed_roads(ids, 0.2, seed=5)
-    assert len(pick_closed_roads(ids, 0.2, seed=5)) == 8
-
-
-def test_scenario_list_is_repeatable_and_ids_are_unique():
-    a = build_scenarios(map_seeds=[100, 101])
-    assert a == build_scenarios(map_seeds=[100, 101])
-    assert len({s["scenario_id"] for s in a}) == len(a)
-    assert all(s["start"] != s["goal"] for s in a)
-
-
-def test_development_maps_cannot_leak_into_the_frozen_list():
-    with pytest.raises(ValueError):
-        check_no_leakage(build_scenarios(map_seeds=[DEV_MAP_SEEDS[0]]))
-
-
-def test_cut_scenarios_have_no_route_and_both_agents_cope():
-    cut = [s for s in build_scenarios(map_seeds=[100]) if s["closure_rate"] == "cut"][0]
-    results = run_scenario(cut)
-    assert results["oracle"]["outcome"] == "no_route"
-    assert results["plan_once"]["outcome"] != "success"
+MAPS, SCENARIOS = load_scenarios(TEST_FILE)
 
 
 def test_oracle_is_never_costlier_than_plan_once_on_any_scenario():
-    for scenario in build_scenarios(map_seeds=[100, 101]):
-        results = run_scenario(scenario)
+    for s in SCENARIOS:
+        results = run_scenario(s, MAPS[s["map_seed"]])
         if results["plan_once"]["outcome"] == "success":
             assert results["oracle"]["cost"] <= results["plan_once"]["cost"] + 1e-9
+
+
+def test_oracle_agrees_with_the_route_exists_flag_in_the_scenario_file():
+    for s in SCENARIOS:
+        oracle = run_scenario(s, MAPS[s["map_seed"]])["oracle"]
+        assert (oracle["outcome"] == "success") == s["route_exists"]
+
+
+def test_nobody_succeeds_when_the_goal_is_cut_off():
+    for s in [s for s in SCENARIOS if s["kind"] == "goal_cut_off"]:
+        results = run_scenario(s, MAPS[s["map_seed"]])
+        assert results["oracle"]["outcome"] == "no_route"
+        assert results["plan_once"]["outcome"] != "success"
+
+
+def test_running_twice_gives_identical_logs(tmp_path):
+    a, b = tmp_path / "a.csv", tmp_path / "b.csv"
+    main(out_path=str(a))
+    main(out_path=str(b))
+    assert a.read_text(encoding="utf-8") == b.read_text(encoding="utf-8")
+    with open(a, newline="", encoding="utf-8") as f:
+        trips = list(csv.DictReader(f))
+    assert len(trips) == 2 * len(SCENARIOS)
+    assert build_table(trips)
+    assert all(r["scenario_id"] for r in failure_rows(trips))

@@ -21,13 +21,13 @@ All maps, flood/road closures, scenarios, and evaluation results in this reposit
 - `src/` — Simulation modules (`generate_map.py`, `closures.py`, `scenarios.py`, `planner.py`, `agent.py`, `validators.py`, `logger.py`, `run_experiment.py`, `demo.py`, `make_tables.py`, `plot_routes.py`)
 - `tests/` — Automated `pytest` test suite
 - `data/` — Synthetic data notes (`data/README.md`)
-- `evaluation/` — Frozen scenario list and evaluation scripts
+- `evaluation/` — Frozen test set (`test_scenarios.json` and its checksum) and the development set
 - `results/` — Generated tables, figures, and logs
 - `docs/` — M2 proposal, architecture figure, system card, and report datasheet
 
 ## Quick Start
 1. Install dependencies: `pip install -r requirements.txt`
 2. Run the tests: `python -m pytest`
-3. Freeze the test list: `python -m src.scenarios`
-4. Run the baseline and oracle: `python -m src.run_experiment`
-5. Build the results table: `python -m src.make_tables`
+3. Check the frozen test set is unchanged and does not leak: `python -m src.scenarios --check`
+4. Run the baseline and oracle on the frozen set: `python -m src.run_experiment`
+5. Build the results table and failure list: `python -m src.make_tables`
