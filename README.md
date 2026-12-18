@@ -31,3 +31,4 @@ All maps, flood/road closures, scenarios, and evaluation results in this reposit
 3. Check the frozen test set is unchanged and does not leak: `python -m src.scenarios --check`
 4. Run the baseline and oracle on the frozen set: `python -m src.run_experiment`
 5. Build the results table and failure list: `python -m src.make_tables`
+6. Run the demo: `python -m src.demo`
