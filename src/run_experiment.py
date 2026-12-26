@@ -14,7 +14,7 @@ before the trip. The plan-once agent finds out on arrival.
 import argparse
 import os
 
-from src.agent import run_oracle, run_plan_once
+from src.agent import run_oracle, run_plan_once, run_replanning
 from src.logger import log_trip, start_log
 from src.scenarios import TEST_FILE, check_frozen_unchanged, load_scenarios
 
@@ -22,12 +22,13 @@ MAX_STEPS = 200
 
 
 def run_scenario(scenario, network, log_path=None):
-    """Run the oracle and the plan-once baseline on one scenario. Returns {agent name: result}."""
+    """Run the oracle, the plan-once baseline and the re-planning agent on one scenario. Returns {agent name: result}."""
     closed = set(scenario["closed_roads"])
     start, goal = scenario["start"], scenario["goal"]
     results = {
         "oracle": run_oracle(network, start, goal, closed),
         "plan_once": run_plan_once(network, start, goal, closed, MAX_STEPS),
+        "replanning": run_replanning(network, start, goal, closed, MAX_STEPS),
     }
     if log_path:
         extra = {"kind": scenario["kind"], "closure_rate": scenario["closure_rate"],

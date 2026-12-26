@@ -67,6 +67,43 @@ def run_plan_once(network, start, goal, closed_roads, max_steps=200):
     return _result("success", travelled, cost_so_far, nodes_expanded)
 
 
-def run_replanning(network, start, goal, closed_roads, max_steps):
-    """Our improvement (M4): same as plan-once, but on a closed road mark it, then plan again."""
-    raise NotImplementedError("run_replanning is for M4")
+def run_replanning(network, start, goal, closed_roads, max_steps=200):
+    """Our improvement (M4): like plan-once, but on a closed road it marks the road and plans again.
+
+    The agent keeps a set of roads it has FOUND closed (known_closed). It only finds out about a
+    closed road when it is standing next to it. Then it adds the road to known_closed, runs A*
+    again from where it stands (A* avoids known_closed), and carries on.
+
+    Result keys are the same as the other agents. "replans" counts how many times it planned again.
+    outcome "no_route" means the agent gave up because no route avoids the roads it has found
+    closed. That can only happen when really no route exists. cost is then what it spent trying.
+    """
+    known_closed = set()
+    planned = a_star(network, start, goal, known_closed)    # first plan: nothing known to be closed
+    if planned is None:
+        return _result("no_route", [], None, 0)
+    route, _cost, nodes_expanded = planned
+
+    roads = _roads_by_pair(network)
+    travelled = [start]
+    cost_so_far = 0.0
+    replans = 0
+    while travelled[-1] != goal:
+        if len(travelled) - 1 >= max_steps:                  # step limit, so it can never loop forever
+            return _result("failure", travelled, cost_so_far, nodes_expanded, replans)
+        here, there = route[0], route[1]
+        road = roads[frozenset((here, there))]
+        if road["id"] in closed_roads:
+            # found a closed road: remember it and plan again from here
+            known_closed.add(road["id"])
+            replans += 1
+            planned = a_star(network, here, goal, known_closed)
+            if planned is None:
+                return _result("no_route", travelled, cost_so_far, nodes_expanded, replans)
+            route, _cost, more_nodes = planned
+            nodes_expanded += more_nodes
+        else:
+            cost_so_far += road["cost"]                      # drive the road
+            travelled.append(there)
+            route = route[1:]                                # the rest of the plan
+    return _result("success", travelled, cost_so_far, nodes_expanded, replans)
